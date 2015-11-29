@@ -2,6 +2,6 @@
 
 ## Setup by languages
 
-* [Elixir](./elixir-setup)
+* [Elixir](./elixir)
 * [Ruby](./ruby)
 * [NodeJS](./node)
