@@ -9,5 +9,5 @@
 3. Append `-endpoint=$COVERALLS_ENDPOINT` to the `goveralls` command. For example:
 
     ```sh
-    goveralls -coverprofile=profile.cov -endpoint=$COVERALLS_ENDPOINT.
+    goveralls -coverprofile=profile.cov -endpoint=$COVERALLS_ENDPOINT
     ```
